@@ -3,19 +3,55 @@
 
 [![Hits](https://hits.sh/github.com/tusugobrr.svg?style=flat-square&label=%F0%9F%AA%BD&extraCount=3265&color=000000&labelColor=000000)](https://hits.sh/github.com/tusugobrr/)
 
-**iwcaution + do not cover dni -15**
+<p align="center">
+Atabook , Site , Site
+  <p align="center">
+  "The night sky is so beautiful, Isnt it?"
+  </div>
 
-i freely hide/block if i find you weird, etc. or if you cover on purpose.
 
-i also hold grudges but its rlly hard to get me upset
+  
+  <img align="left" width="700" src="feverdecor2" alt="Alt text">
 
-i am 18 and usually only afk when at work
+<p align="center">
+txt txt
+<p align="center">
+txt txt
+  <p align="center">
+txt txt
+    <br/>
+ </div>
 
-fever tbs 🤤🤤🤤🤤
 
-placeholder until i get motivated to remake properly 
+<table>
+  <tr>
+    <td>
+      <img src="smallfever1.png" alt="Alt text" width="200"/>
+          </td>
+  </tr>
+</table>
+<br>
 
-make sure ur signing this [atabook](https://dimofyyy.atabook.org/) too. you wanna sign it soo bad
+<table>
+  <tr>
+    <td>
+      <img src="smallfever2.png" alt="Alt text" width="200"/>
+          </td>
+  </tr>
+</table>
+<br>
 
-[![IMG-7509.jpg](https://i.postimg.cc/ryN4GMVL/IMG-7509.jpg)](https://postimg.cc/K444xX39)
 
+      
+<img align="left" width="700" src="feverdecor.png" alt="Alt text">
+
+<p align="center">
+txt txt
+<p align="center">
+txt txt
+  <p align="center">
+txt txt
+
+<br clear="left"/>
+
+       
