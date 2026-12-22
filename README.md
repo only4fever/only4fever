@@ -41,7 +41,7 @@
 
 <br clear="left"/>
 
-<img align="left" width="500" src="feverdecor.png" alt="Alt text">
+<img align="left" width="700" src="feverdecor.png" alt="Alt text">
 <p align="center">
 <img align="center" width="200" src="trinket.png" alt="Alt text">
 <br>
