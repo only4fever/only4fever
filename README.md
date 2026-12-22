@@ -6,11 +6,12 @@
 <p align="center">
 "The night sky is so beautiful, Isnt it?"
   <p align="center">
-  Atabook , Site , Site
+
+  [atabook](only4fever.atabook.org) , [byi](https://goodeveningworld.straw.page) 
     <p align="center">
-      Txt Txt Txt
+       18 yo
       <p align="center">
-        Txt Txt Txt
+        whisper me if you really want me to see something
   </div>
 
 
@@ -47,13 +48,13 @@
 <br>
 
 <p align="Center">
-Txt Txt Txt
+thanks arrow for giving me this readme
   <br>
   <p align="Center">
-    Txt Txt Txt
+    fever yumeshipper <-- blame arrow
     <br>
     <p align="Center">
-      Txt Txt Txt
+      iwcaution always
 
 <br clear="left"/>
 
