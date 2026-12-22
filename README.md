@@ -4,22 +4,18 @@
 [![Hits](https://hits.sh/github.com/tusugobrr.svg?style=flat-square&label=%F0%9F%AA%BD&extraCount=3265&color=000000&labelColor=000000)](https://hits.sh/github.com/tusugobrr/)
 
 <p align="center">
-Atabook , Site , Site
+"The night sky is so beautiful, Isnt it?"
   <p align="center">
-  "The night sky is so beautiful, Isnt it?"
+  Atabook , Site , Site
+    <p align="center">
+      Txt Txt Txt
+      <p align="center">
+        Txt Txt Txt
   </div>
 
 
   
   <img align="left" width="700" src="feverdecor2" alt="Alt text">
-
-<p align="center">
-txt txt
-<p align="center">
-txt txt
-  <p align="center">
-txt txt
-    <br/>
  </div>
 
 
@@ -42,16 +38,24 @@ txt txt
 <br>
 
 
-      
-<img align="left" width="700" src="feverdecor.png" alt="Alt text">
-
-<p align="center">
-txt txt
-<p align="center">
-txt txt
-  <p align="center">
-txt txt
 
 <br clear="left"/>
+
+<img align="left" width="500" src="feverdecor.png" alt="Alt text">
+<p align="center">
+<img align="center" width="200" src="trinket.png" alt="Alt text">
+<br>
+
+<p align="Center">
+Txt Txt Txt
+  <br>
+  <p align="Center">
+    Txt Txt Txt
+    <br>
+    <p align="Center">
+      Txt Txt Txt
+
+<br clear="left"/>
+
 
        
