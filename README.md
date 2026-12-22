@@ -3,11 +3,13 @@
 
 [![Hits](https://hits.sh/github.com/tusugobrr.svg?style=flat-square&label=%F0%9F%AA%BD&extraCount=3265&color=000000&labelColor=000000)](https://hits.sh/github.com/tusugobrr/)
 
-**iwcaution + do not cover ALWAYS dni -15**
+**iwcaution + do not cover dni -15**
 
 i freely hide/block if i find you weird, etc. or if you cover on purpose.
 
-i am 17, 18 on the 23rd (yay!!)
+i am 18 and usually only afk when at work
+
+fever tbs 🤤🤤🤤🤤
 
 placeholder until i get motivated to remake properly 
 
