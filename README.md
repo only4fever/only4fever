@@ -7,6 +7,8 @@
 
 i freely hide/block if i find you weird, etc. or if you cover on purpose.
 
+i also hold grudges but its rlly hard to get me upset
+
 i am 18 and usually only afk when at work
 
 fever tbs 🤤🤤🤤🤤
