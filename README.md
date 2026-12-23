@@ -7,7 +7,7 @@
 "The night sky is so beautiful, Isnt it?"
   <p align="center">
 
-  [atabook](only4fever.atabook.org) , [byi](https://goodeveningworld.straw.page) 
+  <a href="https://only4fever.atabook.org" target="_blank">atabook</a> , [byi](https://goodeveningworld.straw.page) 
     <p align="center">
        18 yo
       <p align="center">
